@@ -36,48 +36,48 @@ Wallpapers for the COSMIC Desktop Environment
 - [COSMIC-Pattern-Light.png](original/COSMIC-Pattern-Light.png)
     - Source: System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [Seth Universe Blue Dark](original/seth-universe-blue-dark.png)
+- [Seth Universe Blue Dark](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/seth-universe-blue-dark.png)
     - Source: Created by Seth Storm Rosenaa for System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [Seth Universe Blue Light](original/seth-universe-blue-light.png)
+- [Seth Universe Blue Light](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/seth-universe-blue-light.png)
     - Source: Created by Seth Storm Rosenaa for System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [Seth Universe Green Dark](original/seth-universe-green-dark.png)
+- [Seth Universe Green Dark](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/seth-universe-green-dark.png)
     - Source: Created by Seth Storm Rosenaa for System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [Seth Universe Green Light](original/seth-universe-green-light.png)
+- [Seth Universe Green Light](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/seth-universe-green-light.png)
     - Source: Created by Seth Storm Rosenaa for System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [Seth Universe Orange Dark](original/seth-universe-orange-dark.png)
+- [Seth Universe Orange Dark](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/seth-universe-orange-dark.png)
     - Source: Created by Seth Storm Rosenaa for System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [Seth Universe Orange Light](original/seth-universe-orange-light.png)
+- [Seth Universe Orange Light](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/seth-universe-orange-light.png)
     - Source: Created by Seth Storm Rosenaa for System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [Seth Universe Red Dark](original/seth-universe-red-dark.png)
+- [Seth Universe Red Dark](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/seth-universe-red-dark.png)
     - Source: Created by Seth Storm Rosenaa for System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [Seth Universe Red Light](original/seth-universe-red-light.png)
+- [Seth Universe Red Light](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/seth-universe-red-light.png)
     - Source: Created by Seth Storm Rosenaa for System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [System76 COSMIC Dark](original/system76-cosmic-dark.png)
+- [System76 COSMIC Dark](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/system76-cosmic-dark.png)
     - Source: System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [System76 COSMIC Light](original/system76-cosmic-light.png)
+- [System76 COSMIC Light](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/system76-cosmic-light.png)
     - Source: System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [System76 Dunes](original/system76-dunes.png)
+- [System76 Dunes](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/system76-dunes.png)
     - Source: System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [System76 Mirror Grove Dark](original/system76-mirror-grove-dark.png)
+- [System76 Mirror Grove Dark](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/system76-mirror-grove-dark.png)
     - Source: System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [System76 Mirror Grove Light](original/system76-mirror-grove-light.png)
+- [System76 Mirror Grove Light](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/system76-mirror-grove-light.png)
     - Source: System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [System76 Still Peaks Dark](original/system76-still-peaks-dark.png)
+- [System76 Still Peaks Dark](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/system76-still-peaks-dark.png)
     - Source: System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
-- [System76 Still Peaks Light](original/system76-still-peaks-light.png)
+- [System76 Still Peaks Light](https://github.com/pop-os/cosmic-theme-bundles/blob/master/resources/backgrounds/system76-still-peaks-light.png)
     - Source: System76
     - License: [CC BY 4.0 INT](https://creativecommons.org/licenses/by/4.0/deed.en)
